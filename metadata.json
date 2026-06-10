@@ -1,0 +1,6 @@
+{
+  "name": "Pasidi Pathralu",
+  "description": "Premium authentic traditional and modern cookware collections, crafted for durability, healthy cooking, and kitchen heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
